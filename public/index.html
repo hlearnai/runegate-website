@@ -8,8 +8,11 @@
 <meta property="og:title" content="Runegate: The Last Portal">
 <meta property="og:description" content="Fill your Portal with every rune. Unlock it with your secret Key. Stop your rivals with 28 spells.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#07061a">
+<meta name="theme-color" content="#0e2236">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -29,24 +32,34 @@
 
 <main id="top">
   <section class="hero">
-    <div class="portal" aria-hidden="true">
-      <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
-      <div class="tri">
-        <span class="t1"><svg class="crystal" width="64" height="64" viewBox="0 0 40 40" aria-hidden="true"><polygon points="20,2 30,20 20,38 10,20" fill="#ff7a2e" opacity=".95"/><polygon points="20,2 30,20 20,20" fill="#fff" opacity=".35"/><polygon points="20,20 10,20 20,38" fill="#000" opacity=".25"/></svg></span>
-        <span class="t2"><svg class="crystal" width="64" height="64" viewBox="0 0 40 40" aria-hidden="true"><polygon points="20,2 30,20 20,38 10,20" fill="#5cc8ff" opacity=".95"/><polygon points="20,2 30,20 20,20" fill="#fff" opacity=".35"/><polygon points="20,20 10,20 20,38" fill="#000" opacity=".25"/></svg></span>
-        <span class="t3"><svg class="crystal" width="64" height="64" viewBox="0 0 40 40" aria-hidden="true"><polygon points="20,2 30,20 20,38 10,20" fill="#ffd93b" opacity=".95"/><polygon points="20,2 30,20 20,20" fill="#fff" opacity=".35"/><polygon points="20,20 10,20 20,38" fill="#000" opacity=".25"/></svg></span>
+    <div class="scene" aria-hidden="true">
+      <div class="sun"></div>
+      <svg class="mtn far" viewBox="0 0 1600 400" preserveAspectRatio="none"><path d="M0 400 L0 250 L90 170 L170 230 L270 120 L360 210 L450 150 L560 240 L650 110 L760 220 L850 160 L960 250 L1060 130 L1160 220 L1250 150 L1350 240 L1450 140 L1530 210 L1600 170 L1600 400Z"/></svg>
+      <svg class="mtn near" viewBox="0 0 1600 400" preserveAspectRatio="none"><path d="M0 400 L0 300 L120 220 L230 290 L330 200 L440 300 L520 260 L600 320 L1000 320 L1080 250 L1170 300 L1270 190 L1380 280 L1480 220 L1600 290 L1600 400Z"/></svg>
+      <div class="mist"></div>
+      <svg class="island isl-castle" viewBox="0 0 300 220"><path class="rock" d="M20 120 Q150 100 280 120 L240 160 L200 200 L150 218 L105 196 L60 160Z"/><path class="grass" d="M18 122 Q150 96 282 122 Q150 112 18 122Z"/><g class="castle"><rect x="110" y="40" width="80" height="78"/><rect x="96" y="22" width="22" height="96"/><rect x="182" y="22" width="22" height="96"/><polygon points="96,22 107,0 118,22"/><polygon points="182,22 193,0 204,22"/><rect x="138" y="10" width="24" height="40"/><polygon points="138,10 150,-14 162,10"/><rect class="win" x="145" y="66" width="10" height="16" rx="5"/><rect class="win" x="102" y="50" width="8" height="12" rx="4"/><rect class="win" x="189" y="50" width="8" height="12" rx="4"/></g></svg>
+      <svg class="island isl-a" viewBox="0 0 200 120"><path class="rock" d="M10 40 Q100 26 190 40 L150 80 L100 112 L52 80Z"/><path class="grass" d="M8 42 Q100 22 192 42 Q100 34 8 42Z"/><circle class="tree" cx="60" cy="26" r="13"/><circle class="tree" cx="80" cy="20" r="16"/><circle class="tree" cx="140" cy="27" r="12"/></svg>
+      <svg class="island isl-b" viewBox="0 0 200 120"><path class="rock" d="M10 40 Q100 30 190 40 L140 82 L96 110 L60 78Z"/><path class="grass" d="M8 42 Q100 26 192 42 Q100 36 8 42Z"/><circle class="tree" cx="120" cy="24" r="15"/><circle class="tree" cx="96" cy="30" r="10"/></svg>
+      <div class="portal3d">
+        <div class="vwrap"><div class="vortex"></div><div class="vortex v2"></div></div>
+        <svg class="arch" viewBox="0 0 300 360"><defs><linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a7a294"/><stop offset="1" stop-color="#5b5a55"/></linearGradient></defs><path fill="url(#stone)" stroke="#2c2b29" stroke-width="4" d="M20 360 L20 150 A130 130 0 0 1 280 150 L280 360 L236 360 L236 152 A86 86 0 0 0 64 152 L64 360Z"/><path fill="none" stroke="#ffd36b" stroke-width="3" opacity=".75" d="M64 360 L64 152 A86 86 0 0 1 236 152 L236 360"/><g stroke="#2c2b29" stroke-width="3" opacity=".5"><path d="M20 230 L64 230 M236 230 L280 230 M20 300 L64 300 M236 300 L280 300 M44 92 L78 118 M256 92 L222 118 M150 20 L150 66"/></g><g class="gem"><polygon points="150,0 166,26 150,54 134,26" fill="#ff7a2e"/><polygon points="150,0 166,26 150,26" fill="#fff" opacity=".45"/></g><g class="gem g2"><polygon points="38,128 52,150 38,174 24,150" fill="#5cc8ff"/><polygon points="38,128 52,150 38,150" fill="#fff" opacity=".45"/></g><g class="gem g3"><polygon points="262,128 276,150 262,174 248,150" fill="#ffd93b"/><polygon points="262,128 276,150 262,150" fill="#fff" opacity=".45"/></g></svg>
       </div>
+      <div class="floor"></div>
     </div>
-    <p class="kicker">A 3D fantasy card game of runes, spells and secret Keys</p>
+    <div class="hero-copy">
+<p class="kicker">A 3D fantasy card game of runes, spells and secret Keys</p>
     <h1>RUNEGATE<span>The Last Portal</span></h1>
     <p class="lead">Fill your Portal with every rune in play. Unlock it with your secret Key.
     Use spells to stop your rivals before they do the same, in a living world of floating islands that reacts to every spell.</p>
+    </div>
+    <div class="hero-floor">
     <div class="platforms">
       <span class="badge">PC (Steam)</span>
       <span class="badge">Android (Google Play)</span>
       <span class="badge">iPhone and iPad (App Store)</span>
     </div>
     <p class="soon">Coming soon</p>
+    </div>
   </section>
 
   <section id="how" class="block">
@@ -154,7 +167,7 @@
     <div class="steps rewards">
       <div class="step"><h3>24 ranks</h3><p>Every Orb you earn counts toward your rank. Climb from Cadet all the way to Last Portal Keeper.</p></div>
       <div class="step"><h3>Fair to play</h3><p>The whole base game unlocks with Orbs you earn by playing. Real money never buys Orbs or runes. Only the Cosmic DLC is paid.</p></div>
-      <div class="step"><h3>Cosmetics on the way</h3><p>Pick the looks you want with pick packs (2 for $0.99, 10 for $2.99, 30 for $6.99), or get them all with the Collector&#x27;s Vault. The Deluxe Edition ($24.99) adds the Cosmic DLC. Looks only, never power.</p></div>
+      <div class="step"><h3>Cosmetics</h3><p>Six shelves to make the game yours: Card Backs, Card Trails, Key Glows, Victory shows, Sky Themes and Ambient effects like fireflies, petals and embers. Get them with picks (2 for $0.99, 10 for $2.99, 30 for $6.99), all at once with the Collector&#x27;s Vault, or with the Deluxe Edition ($24.99, includes the Cosmic DLC). Looks only, never power.</p></div>
     </div>
   </section>
 
