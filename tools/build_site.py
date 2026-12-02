@@ -4,7 +4,7 @@ glass GLASS fill, a thin edge at 45%, square corner brackets, RG-OS headers, sca
 the power-up line of light, cut gems, turn-counter badges, the rank chip and the BATTLE LOG."""
 import html, pathlib
 
-OUT = pathlib.Path("/home/claude/repo/public")
+OUT = pathlib.Path(__file__).resolve().parent.parent / "public"
 
 def c(r, g, b):
     return "#%02x%02x%02x" % (round(r * 255), round(g * 255), round(b * 255))
@@ -186,7 +186,7 @@ page = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Runegate: The Last Portal</title>
-<meta name="description" content="Runegate: The Last Portal is a 3D fantasy card game of runes, spells and secret Keys. Fill your Portal with every rune, then unlock it before your rivals do. Coming to PC, Android and iOS.">
+<meta name="description" content="Runegate: The Last Portal is a 3D fantasy card game of runes, spells and secret Keys. Fill your Portal with every rune, then unlock it before your rivals do. Coming soon on Steam.">
 <meta property="og:title" content="Runegate: The Last Portal">
 <meta property="og:description" content="Fill your Portal with every rune. Unlock it with your secret Key. Stop your rivals with 28 spells.">
 <meta property="og:type" content="website">
@@ -217,10 +217,7 @@ page = f"""<!DOCTYPE html>
     </div>
     {win('<span class="tag">NEXT</span><span class="type" data-text="Fill your Portal with every rune in play. Unlock it with your secret Key."></span><i class="caret"></i>', cls="next")}
     <div class="fan">{cards_fan}</div>
-    <div class="platforms">
-      <span class="hb">PC · STEAM</span><span class="hb">ANDROID · GOOGLE PLAY</span><span class="hb">IPHONE + IPAD · APP STORE</span>
-    </div>
-    <div class="start">COMING &nbsp;SOON</div>
+    <div class="start">COMING &nbsp;SOON &nbsp;ON &nbsp;STEAM</div>
   </section>
 
   <section id="how" class="block">
