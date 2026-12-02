@@ -102,9 +102,9 @@ cards_fan = "".join(
 
 steps = [
     ("PICK YOUR SECRET KEY", "Draw a card from the Main Deck. Its rune is your Key, hidden from everyone else."),
-    ("BUILD YOUR PORTAL", "Place runes into your Portal console. Each rune lights a crystal. Light every rune in play to activate it."),
+    ("LIGHT YOUR CONSOLE", "Place runes on your portal console. Each rune lights a crystal. Light every crystal in play to activate it."),
     ("CAST SPELLS", "Put two runes in your Spell area to cast one of 28 spells: attack, steal, shield, spy and more."),
-    ("UNLOCK AND WIN", "With your Portal active and a card matching your Key in hand, unlock it. First one through wins."),
+    ("UNLOCK THE PORTAL", "With your console active and a card matching your Key in hand, unlock the Portal. First one through wins."),
 ]
 step_rows = "".join(
     f'<div class="row">{badge(i + 1, "var(--cyan)")}<div><div class="rn">{t}</div><div class="rw">{d}</div></div></div>'
@@ -186,9 +186,9 @@ page = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Runegate: The Last Portal</title>
-<meta name="description" content="Runegate: The Last Portal is a 3D fantasy card game of runes, spells and secret Keys. Fill your Portal with every rune, then unlock it before your rivals do. Coming soon on Steam.">
+<meta name="description" content="Runegate: The Last Portal is a 3D fantasy card game of runes, spells and secret Keys. Light every crystal on your console, then unlock the Portal before your rivals do. Coming soon on Steam.">
 <meta property="og:title" content="Runegate: The Last Portal">
-<meta property="og:description" content="Fill your Portal with every rune. Unlock it with your secret Key. Stop your rivals with 28 spells.">
+<meta property="og:description" content="Light every crystal on your console. Unlock the Portal with your secret Key. Stop your rivals with 28 spells.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://runegate.us/img/card_back_runegate.webp">
 <meta name="theme-color" content="#010b13">
@@ -215,7 +215,7 @@ page = f"""<!DOCTYPE html>
       <div class="sub">THE &nbsp;LAST &nbsp;PORTAL</div>
       <div class="rule"></div>
     </div>
-    {win('<span class="tag">NEXT</span><span class="type" data-text="Fill your Portal with every rune in play. Unlock it with your secret Key."></span><i class="caret"></i>', cls="next")}
+    {win('<span class="tag">NEXT</span><span class="type" data-text="Light every crystal on your console. Unlock the Portal with your secret Key."></span><i class="caret"></i>', cls="next")}
     <div class="fan">{cards_fan}</div>
     <div class="start">COMING &nbsp;SOON &nbsp;ON &nbsp;STEAM</div>
   </section>
