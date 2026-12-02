@@ -21,18 +21,18 @@ BASE7 = ["Fire", "Ice", "Lightning", "Water", "Earth", "Light", "Dark"]
 SPELLS = [
     ("Steal", "Fire", "Fire", "Take a random card from a player's hand."),
     ("Intercept", "Fire", "Ice", "Take the rune waiting in a player's Spell area."),
-    ("Attack", "Fire", "Lightning", "Remove one rune of your choice from a Portal."),
-    ("Shield", "Ice", "Ice", "Blocks one attack or wipe on your Portal for 3 turns."),
+    ("Attack", "Fire", "Lightning", "Remove one rune of your choice from a rival's portal console."),
+    ("Shield", "Ice", "Ice", "Blocks one attack or wipe on your portal console for 3 turns."),
     ("Search", "Ice", "Lightning", "Draw 3 cards, keep 1, then play one more card."),
-    ("Wipe", "Lightning", "Lightning", "Remove ALL runes from a Portal. A Shield blocks it."),
-    ("Steam", "Water", "Fire", "Burns away a Portal Shield, even a fortified one, and every effect on it."),
+    ("Wipe", "Lightning", "Lightning", "Remove ALL runes from a rival's portal console. A Shield blocks it."),
+    ("Steam", "Water", "Fire", "Burns away a player's Shield, even a fortified one, and every effect on their portal console."),
     ("Flood", "Water", "Water", "Draw 2 extra cards."),
     ("Fortify", "Earth", "Earth", "Your Shield holds one more hit."),
     ("Rockfall", "Lightning", "Earth", "Every opponent loses the rune waiting in their Spell area."),
     ("Reveal", "Ice", "Light", "See an opponent's secret Key until your next turn is over."),
     ("Restore", "Light", "Light", "Put back the last crystal you lost."),
-    ("Cloak", "Ice", "Dark", "Your Portal can't be targeted for 3 turns."),
-    ("Drain", "Fire", "Dark", "Take a lit crystal from a Portal: a rune you are missing."),
+    ("Cloak", "Ice", "Dark", "Your portal console can't be targeted for 3 turns."),
+    ("Drain", "Fire", "Dark", "Take a lit crystal from a rival's portal console: a rune you are missing."),
     ("Freeze", "Ice", "Water", "A player can't cast spells for 3 turns."),
     ("Swap", "Lightning", "Water", "You and a player swap one random card from your hands."),
     ("Mire", "Water", "Earth", "A player skips their draw for 3 turns."),
@@ -45,7 +45,7 @@ SPELLS = [
     ("Blackout", "Lightning", "Dark", "For 3 turns, every spell this player casts comes out as a random one."),
     ("Mirror", "Light", "Dark", "The next harmful spell aimed at you hits its caster instead."),
     ("Undertow", "Water", "Dark", "Take the top card of the discard pile into your hand."),
-    ("Curse", "Earth", "Dark", "Every rune a player puts in their Portal for 3 turns crumbles."),
+    ("Curse", "Earth", "Dark", "Every rune a player puts on their portal console for 3 turns crumbles."),
     ("Eclipse", "Dark", "Dark", "Puts out every Shield and Cloak on the table, then you draw 1 card."),
 ]
 
@@ -61,7 +61,7 @@ EVENTS = [
     ("BLACK HOLE", c(0.55, 0.28, 1.0), "It drags the castle and the islands toward it, then swallows every player's whole hand."),
     ("GRAVITY SURGE", c(0.42, 0.4, 1.0), "Gravity lets go: the castle and the floor float away, then slam back down. Every secret Key is replaced."),
     ("SUN FLARE", c(1.0, 0.78, 0.22), "A second sun bursts and sets the forest ablaze. Every Shield and every effect burns away."),
-    ("RADIATION BELTS", c(0.62, 1.0, 0.08), "Green auroras, sick fog and lightning. Every Portal loses a crystal, unless a Shield soaks it."),
+    ("RADIATION BELTS", c(0.62, 1.0, 0.08), "Green auroras, sick fog and lightning. Every portal console loses a crystal, unless a Shield soaks it."),
 ]
 
 FEATS = [("SPELLCASTER", "Cast 3 different spells", 300), ("HUNTER", "Hurt your rivals with spells", 600),
@@ -171,12 +171,12 @@ feat_rows = "".join(f'<div class="frow">{badge("◆", "var(--gold)", "var(--gold
                     for n, d, x in FEATS)
 
 log_lines = [
-    ("You placed a Fire rune in your Portal", c(1.0, 0.36, 0.18)),
+    ("You placed a Fire rune on your console", c(1.0, 0.36, 0.18)),
     ("CPU 1 cast FREEZE on you", c(0.5, 0.85, 1.0)),
     ("Your SHIELD blocked CPU 2's ATTACK", c(0.35, 1.0, 0.6)),
     ("You cast DRAIN on CPU 1: Earth taken", c(0.66, 0.36, 1.0)),
     ("COSMIC EVENT: SUN FLARE", c(1.0, 0.78, 0.22)),
-    ("Your Portal is ACTIVE!", c(1.0, 0.8, 0.3)),
+    ("Your portal console is ACTIVE!", c(1.0, 0.8, 0.3)),
 ]
 log_html = "".join(f'<div class="ll" style="--c:{col};--a:{0.4 + 0.6 * (i + 1) / 6:.2f}">›&nbsp; {e(t)}</div>' for i, (t, col) in enumerate(log_lines))
 
@@ -222,7 +222,7 @@ page = f"""<!DOCTYPE html>
 
   <section id="how" class="block">
     {win(f'<p class="lead">A 3D fantasy card game of runes, spells and secret Keys, played in a living world of floating islands.</p><div class="rows">{step_rows}</div>', head="◆ HOW TO PLAY", cls="big")}
-    {win(f'<div class="rcards">{rune_cards}</div><p class="note">You start with Fire, Ice and Lightning. Unlock Water, Earth, Light and Dark in order with the Orbs you earn by playing. Every new rune adds a crystal to your Portal console and new spells to the game.</p>', head="◆ SEVEN RUNES", right="7 / 7", cls="big")}
+    {win(f'<div class="rcards">{rune_cards}</div><p class="note">You start with Fire, Ice and Lightning. Unlock Water, Earth, Light and Dark in order with the Orbs you earn by playing. Every new rune adds a crystal to your portal console and new spells to the game.</p>', head="◆ SEVEN RUNES", right="7 / 7", cls="big")}
   </section>
 
   <section id="world" class="block">
