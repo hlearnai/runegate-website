@@ -6,7 +6,9 @@ Website files live in `public/`:
 
 - `index.html` - the page
 - `style.css` - the look
-- `stars.js` - the twinkling star background
+- `ar.js` - stars, typing, AR windows powering up
+- `img/` - real game art (rune cards, card back, portal swirl)
+- `tools/build_site.py` - generates the page (run it, then push)
 - `404.html` - page shown for wrong links
 - `favicon.svg` - tab icon
 
